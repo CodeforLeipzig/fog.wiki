@@ -18,4 +18,5 @@
 * use https://www.transifex.com later on for other languages
 * adding multiple locations to a questions?
 * a liking functionality for added locations
-* a liking functionality for addes answers(?)
+* a liking functionality for adds answers(?)
+* add "quizzes" or "games" for users to improve the information on not well known locations - as a benefit there "rating" gets increased
