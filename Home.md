@@ -1,14 +1,15 @@
 # Welcome to the fog wiki!
 
-* ratings for already entered locations?
-* comments for already entered locations?
-
 ## discussed points
 
 * map
+    * filtering with tags
+    * search by name
+    * show-open-questions
+    * "hot topic locations" (locations with a lot of questions/reviews/discussions)
+    * region based search (later?)
+* login with social media accounts
 * css framework: materializecss.com
-* filtering with tags
-* region based search (later?)
 * discussion platform that favor active users (e.g. questions of active users gets highlighted and other users can comment using disqus.com)
 * allow users to add reviews for locations as well as comment this reviews (using disqus again)
 * questions related to locations
@@ -16,3 +17,5 @@
 * UI languages english and german at the beginning
 * use https://www.transifex.com later on for other languages
 * adding multiple locations to a questions?
+* a liking functionality for added locations
+* a liking functionality for addes answers(?)
