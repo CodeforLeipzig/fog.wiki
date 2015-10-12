@@ -9,8 +9,8 @@
     * "hot topic locations" (locations with a lot of questions/reviews/discussions)
     * region based search (later?)
 * login with social media accounts
-* css framework: materializecss.com
-* discussion platform that favor active users (e.g. questions of active users gets highlighted and other users can comment using disqus.com)
+* css framework: https://materializecss.com
+* discussion platform that favor active users (e.g. questions of active users gets highlighted and other users can comment using https://disqus.com)
 * allow users to add reviews for locations as well as comment this reviews (using disqus again)
 * questions related to locations
 * user generated content should be translatable
